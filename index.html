@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Data Collection Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>COMPANY DATA COLLECTION FORM</h2>
+
+  <form class="data-form">
+    <fieldset class="main-fieldset">
+      <legend><strong>General Info</strong></legend>
+
+      <div class="form-sections">
+ 
+        <fieldset class="sub-fieldset">
+          <legend>Personal Info</legend>
+
+          <label>Name: <input type="text" required></label>
+          <label>Last Name: <input type="text" required></label>
+
+          <label>Gender:</label>
+          <div class="radio-group">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+          </div>
+
+          <label>Birth Date: <input type="date"></label>
+          <label>Address: <input type="text"></label>
+          <label>E-mail: <input type="email"></label>
+        </fieldset>
+
+        <fieldset class="sub-fieldset">
+          <legend>Business Info</legend>
+
+          <label>Company Name: <input type="text" required></label>
+          <label>Address: <input type="text"></label>
+          <label>Phone/Fax: <input type="text"></label>
+          <label>Contact Name: <input type="text"></label>
+          <label>Contact's E-mail: <input type="email"></label>
+          <label>Website: <input type="url"></label>
+        </fieldset>
+      </div>
+    </fieldset>
+
+    <div class="languages">
+      <label><input type="checkbox"> English</label>
+      <label><input type="checkbox"> Swahili</label>
+      <label><input type="checkbox"> French</label>
+      <label><input type="checkbox"> Spanish</label>
+    </div>
+
+    <button type="submit">Next</button>
+  </form>
+<footer>
+    <p>Ruth Macharia 25/02270</p>
+</footer>
+
+</body>
+</html>
